@@ -61,3 +61,7 @@ showCartProduct();
 // calculating the card total in our cartProducts page
 // --------------------------------------------------------
 updateCartProductTotal();
+
+document.getElementById('buyButton').addEventListener('click', function() {
+  window.location.href = 'payment.html';
+});
